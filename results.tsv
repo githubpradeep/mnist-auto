@@ -1,1 +1,7 @@
 commit	val_accuracy	memory_mb	status	description
+1cd07a5	0.981400	0.0	keep	baseline provided test=0.984800 time=60.2s cpu
+1cd07a5	0.000000	0.0	crash	exp1 batchnorm pooled head schedule shift2
+1cd07a5	0.985800	0.0	keep	exp2 batchnorm pooled head cosine shift2
+1cd07a5	0.984400	0.0	discard	exp3 width40 head128 shift1 lower reg
+1cd07a5	0.987800	0.0	keep	exp4 no smoothing dropout0 shift1 wd7e-4
+1cd07a5	0.986600	0.0	discard	exp5 shift0 wd5e-4 short warmup
